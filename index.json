@@ -1,0 +1,66 @@
+{
+  "format": "hue-recipe-index",
+  "recipes": [
+    {
+      "author": "hina-kura49",
+      "bundleID": "app.jot.notes",
+      "bytes": 465,
+      "minHueVersion": "1.1.0",
+      "name": "Jot",
+      "notes": "The folded page reads well on reeded glass.",
+      "path": "recipes/app.jot.notes.json",
+      "recommendedStyle": "clear",
+      "revision": 1,
+      "sha256": "b5d3b2ddbfbd08f094af987845b3314caff90918e1ef247e25ff24430a4be198"
+    },
+    {
+      "author": "hina-kura49",
+      "bundleID": "com.github.hina-kura49.ccbar",
+      "bytes": 565,
+      "minHueVersion": "1.1.0",
+      "name": "CCBar",
+      "notes": "The gauge and the 7d label separate cleanly. A little padding keeps the label off the rim; looks best Tinted in a warm yellow that reads on blue wallpapers.",
+      "path": "recipes/com.github.hina-kura49.ccbar.json",
+      "recommendedStyle": "tinted",
+      "revision": 1,
+      "sha256": "50389cdd1147a1f53862b078b092a4be073cca2e8148e4f62dfa40bab5bfad27"
+    },
+    {
+      "author": "hina-kura49",
+      "bundleID": "com.mitchellh.ghostty",
+      "bytes": 611,
+      "minHueVersion": "1.1.0",
+      "name": "Ghostty",
+      "notes": "The metal frame and the scanline screen make automatic separation fail. Keep only the bright ghost and center it.",
+      "path": "recipes/com.mitchellh.ghostty.json",
+      "recommendedStyle": "clear-dark",
+      "revision": 1,
+      "sha256": "5053b4361983900d53107e853ce1d6abfb18832ff89849e2a77755e760fdf119"
+    },
+    {
+      "author": "hina-kura49",
+      "bundleID": "com.raycast.macos",
+      "bytes": 557,
+      "minHueVersion": "1.1.0",
+      "name": "Raycast",
+      "notes": "Uses only the logo mark in the top right; the word mark and the glowing frame are left out.",
+      "path": "recipes/com.raycast.macos.json",
+      "recommendedStyle": "tinted",
+      "revision": 1,
+      "sha256": "513571c1536a3d1d6f851123092ee4bb7a2b88edb815b3243438ed9dd6b7eaf8"
+    },
+    {
+      "author": "hina-kura49",
+      "bundleID": "com.valvesoftware.steam",
+      "bytes": 458,
+      "minHueVersion": "1.1.0",
+      "name": "Steam",
+      "notes": "The blue gradient is too strong for automatic separation; the glyph is the white mark.",
+      "path": "recipes/com.valvesoftware.steam.json",
+      "recommendedStyle": "clear",
+      "revision": 1,
+      "sha256": "f1803a7482906c3f49dda9d2408ae2af4b2252f38f4ab599594762faafc85777"
+    }
+  ],
+  "version": 1
+}

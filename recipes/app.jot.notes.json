@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/hina-kura49/hue/main/docs/recipes.schema.json",
+  "schema": 1,
+  "bundleID": "app.jot.notes",
+  "name": "Jot",
+  "author": "hina-kura49",
+  "minHueVersion": "1.1.0",
+  "revision": 1,
+  "notes": "The folded page reads well on reeded glass.",
+  "glyph": { "threshold": 0.24 },
+  "recommended": { "style": "clear", "theme": "glass-fluted", "material": "fluted" },
+  "styles": { "clear-dark": { "material": "dew" } }
+}

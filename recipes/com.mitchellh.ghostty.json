@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/hina-kura49/hue/main/docs/recipes.schema.json",
+  "schema": 1,
+  "bundleID": "com.mitchellh.ghostty",
+  "name": "Ghostty",
+  "author": "hina-kura49",
+  "minHueVersion": "1.1.0",
+  "revision": 1,
+  "notes": "The metal frame and the scanline screen make automatic separation fail. Keep only the bright ghost and center it.",
+  "glyph": {
+    "source": "luminance",
+    "inset": 0.14,
+    "region": {
+      "x": 0.18,
+      "y": 0.2,
+      "width": 0.4,
+      "height": 0.42
+    }
+  },
+  "recommended": {
+    "style": "clear-dark",
+    "theme": "clear-dark"
+  }
+}

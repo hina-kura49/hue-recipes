@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/hina-kura49/hue/main/docs/recipes.schema.json",
+  "schema": 1,
+  "bundleID": "com.raycast.macos",
+  "name": "Raycast",
+  "author": "hina-kura49",
+  "minHueVersion": "1.1.0",
+  "revision": 1,
+  "notes": "Uses only the logo mark in the top right; the word mark and the glowing frame are left out.",
+  "glyph": { "source": "luminance", "inset": 0.1, "region": { "x": 0.45, "y": 0.12, "width": 0.42, "height": 0.42 } },
+  "recommended": { "style": "tinted" },
+  "styles": { "tinted": { "color": "#FF6363" } }
+}

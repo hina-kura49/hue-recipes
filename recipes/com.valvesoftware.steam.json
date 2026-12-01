@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/hina-kura49/hue/main/docs/recipes.schema.json",
+  "schema": 1,
+  "bundleID": "com.valvesoftware.steam",
+  "name": "Steam",
+  "author": "hina-kura49",
+  "minHueVersion": "1.1.0",
+  "revision": 1,
+  "notes": "The blue gradient is too strong for automatic separation; the glyph is the white mark.",
+  "glyph": { "source": "color", "color": "#FFFFFF", "tolerance": 0.3 },
+  "recommended": { "style": "clear" }
+}

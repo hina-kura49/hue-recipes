@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/hina-kura49/hue/main/docs/recipes.schema.json",
+  "schema": 1,
+  "bundleID": "com.github.hina-kura49.ccbar",
+  "name": "CCBar",
+  "author": "hina-kura49",
+  "minHueVersion": "1.1.0",
+  "revision": 1,
+  "notes": "The gauge and the 7d label separate cleanly. A little padding keeps the label off the rim; looks best Tinted in a warm yellow that reads on blue wallpapers.",
+  "glyph": { "padding": 0.04 },
+  "recommended": { "style": "tinted", "material": "prism" },
+  "styles": { "tinted": { "color": "#FFE066" } }
+}
